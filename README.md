@@ -1,34 +1,32 @@
-# Awesome Software Architecture [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Software Architecture
 
-[![DOI](https://zenodo.org/badge/1194986697.svg)](https://doi.org/10.5281/zenodo.19681631) <br />
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1194986697.svg)](https://doi.org/10.5281/zenodo.19681631)
+
+## Table of Contents
+
+- [Architectural Patterns](#architectural-patterns)
+- [System Design & Modeling](#system-design-modeling)
+- [Monoliths, Modular Systems & Microservices](#monoliths-modular-systems-microservices)
+- [Event-Driven & Distributed Systems](#event-driven-distributed-systems)
+- [Domain-Driven Design](#domain-driven-design)
+- [API & Integration Architecture](#api-integration-architecture)
+- [Cloud & Infrastructure Architecture](#cloud-infrastructure-architecture)
+- [Observability, Reliability & Resilience](#observability-reliability-resilience)
+- [Security Architecture](#security-architecture)
+- [Architecture Decision Records & Documentation](#architecture-decision-records-documentation)
+- [Reference Implementations](#reference-implementations)
+- [Learning & Resources](#learning-resources)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
 > A curated list of architectural patterns, frameworks, tools, and resources for designing scalable, maintainable, resilient, and understandable software systems.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Architectural Patterns](#architectural-patterns)
-- [System Design & Modeling](#system-design--modeling)
-- [Monoliths, Modular Systems & Microservices](#monoliths-modular-systems--microservices)
-- [Event-Driven & Distributed Systems](#event-driven--distributed-systems)
-- [Domain-Driven Design](#domain-driven-design)
-- [API & Integration Architecture](#api--integration-architecture)
-- [Cloud & Infrastructure Architecture](#cloud--infrastructure-architecture)
-- [Observability, Reliability & Resilience](#observability-reliability--resilience)
-- [Security Architecture](#security-architecture)
-- [Architecture Decision Records & Documentation](#architecture-decision-records--documentation)
-- [Reference Implementations](#reference-implementations)
-- [Learning & Resources](#learning--resources)
 
 ## Architectural Patterns
 
@@ -183,7 +181,7 @@ Books, articles, communities, and references for software architecture.
 - [Awesome Cloud](https://github.com/brandonhimpfen/awesome-cloud) — Cloud platforms, services, and resources.
 - [Awesome APIs](https://github.com/brandonhimpfen/awesome-apis) — API tooling, standards, and resources.
 - [Awesome Testing](https://github.com/brandonhimpfen/awesome-testing) — Testing tools and practices for software quality.
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
@@ -192,6 +190,6 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
